@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Grid Layout</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+          *{
+            box-sizing: content-box;
+            padding: 0px;
+            margin: 0px;
+          }
+          .container{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-template-rows: repeat(2 1fr);
+            gap: 8px;
+          }
+          .container div{
+                          background:linear-gradient(30deg,blue,navy,skyblue,aqua,yellow)
+                         
+          }
+          .hello{
+            text-align: center;
+            color: white;
+            font-family: ' Arial, sans-serif;
+          }
+          body{
+            background: linear-gradient(30deg,rgb(240, 190, 190),rgb(179, 187, 231),rgb(238, 204, 192));
+          }
+          h1{
+            text-align: center;
+            color: navy;
+            font-family: ' Arial, sans-serif;
+          }
+        </style>
+    </head>
+    <body>
+       <h1>Welcome to the CSS Grid Layout</h1>
+       <section class="container hello">
+       <div>
+        <p>It is the first part in the CSS Grid Layout</p>
+        <p>We can also make the responsive using the media queries</p>
+        <p>First, we need to define a container using the `display: grid` property</p>
+       </div>
+       <div>
+        <p>It is the second part in the CSS Grid Layout</p>
+        <p>Media queries is used to make the layout Responsive</p>
+        <p>Grid is Two Dimensional layout model</p>
+       </div>
+       <div>
+        <p>it is a thrid part of the grid layout</p>
+        <p>Usinng Grid We are able to prepare a one real time layout model</p>
+        <p>It is a useful property</p>
+       </div> 
+       <div>
+        <p>We should the grid container using the Justify-content and align-content</p>
+        <p>We should align the the grid items using the justify-items and the align-items</p>
+        <p>we should aligh the one item using the justify self and the align self</p>
+       </div> 
+       <div>
+        <p>The values of the justify content is the start,center,end,space-between and space-around</p>
+        <p>The values of the justify-items and the align-items are the start.,end,center and the strech</p>
+        <p>The values of the justify-self and the align-self are the start.,end,center and the strech</p>
+       </div>
+       <div>
+        <p>The default value of the justify-content and the align-content is the start</p>
+        <p>The default value of the justify-items and the align-items is the stretch</p>
+        <p>The default value of the justify-self and the align-self is the stretch</p>
+       </div>
+       </section>
+    </body>
+</html>
